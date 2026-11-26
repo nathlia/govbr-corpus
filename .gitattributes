@@ -11,6 +11,8 @@ public/pnip-c/** -text
 public/pnip-d/** -text
 # A ala pnip-f/ (tela F, processos) também: build congelado byte a byte (public/pnip-f/manifesto.json).
 public/pnip-f/** -text
+# A ala pnip-f2/ (tela F2, processos) também: build congelado byte a byte (public/pnip-f2/manifesto.json).
+public/pnip-f2/** -text
 # A cópia do core.js da tela de cadastro de país é conferida byte a byte contra o pacote @govbr-ds/core 3.7.0.
 public/cadastro-pais/core.min.js -text
 # Página construída da tela E (cadastro-pais): fins de linha fixados para que qualquer checkout (com ou sem
