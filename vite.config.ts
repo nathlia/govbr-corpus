@@ -15,11 +15,13 @@ import react from "@vitejs/plugin-react";
  *
  * Ala pnip-d/ (tela D, `processos`, substituta da C abaixo do piso): mesmo fork, base href /pnip-d/,
  * mesmas regras.
+ *
+ * Ala pnip-f/ (tela F, `processos`): mesmo fork (ramo tela-f), base href /pnip-f/, mesmas regras.
  */
-const PNIP_PREFIXOS = ["/pnip/", "/pnip-c/", "/pnip-d/"];
+const PNIP_PREFIXOS = ["/pnip/", "/pnip-c/", "/pnip-d/", "/pnip-f/"];
 const PNIP_ALIASES: Record<string, string> = { "/assets/images/exit-icon.png": "/pnip/assets/images/exit-icon.png" };
 
-/** Destino da reescrita, ou `null` quando o pedido não é de uma das alas pnip/, pnip-c/ e pnip-d/. */
+/** Destino da reescrita, ou `null` quando o pedido não é de uma das alas pnip/, pnip-c/, pnip-d/ e pnip-f/. */
 function pnipRota(path: string): string | null {
   if (PNIP_ALIASES[path]) return PNIP_ALIASES[path];
   const prefixo = PNIP_PREFIXOS.find((p) => path.startsWith(p));
